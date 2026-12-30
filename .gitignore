@@ -1,0 +1,19 @@
+# 大体积离线安装包（超过 Git 平台单文件限制，按 readme.md 链接下载）
+Miniforge3-*.sh
+*.iso
+*.run
+*.tar.gz
+*.tar.gz.part-*
+
+# 本机生成的 SSH 公钥与安装日志
+authorized_keys
+authorized_keys.tmp
+id_ed25519*
+id_ecdsa*
+id_rsa*
+*.log
+
+# 系统杂项
+.DS_Store
+Thumbs.db
+desktop.ini
